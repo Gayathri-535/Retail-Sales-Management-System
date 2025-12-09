@@ -1,4 +1,4 @@
-# TruEstate Retail Sales Management System
+# Retail Sales Management System
 
 ## Overview
 A full‑stack sales management dashboard that allows users to explore retail transactions with advanced search, multi‑filtering, sorting, and pagination on top of a large MongoDB dataset. The UI follows the TruEstate assignment structure with a filter panel, search bar, transaction table, and pagination controls.
